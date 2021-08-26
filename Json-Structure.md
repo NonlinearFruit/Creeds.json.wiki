@@ -6,6 +6,8 @@ Every json file includes a `Metadata` and `Data` attribute on the root object. T
 
 ### Metadata Structure
 
+This is the header information that every creed should have. Read the schema [here!](https://github.com/NonlinearFruit/Creeds.json/blob/master/spec/creeds/Metadata.schema.json)
+
 ```
 {
   "Metadata": {
@@ -29,7 +31,7 @@ There are several 'formats' to these creeds. Here are the big 4 and what they ar
 
 #### Creed
 
-This format is named such due to most of the earliest creeds falling into this category.
+This format is named such due to most of the earliest creeds falling into this category. It is just one string of text without any other structure. This string of text could have multiple paragraphs but will not have sections, chapters or the like. Read the schema [here!](https://github.com/NonlinearFruit/Creeds.json/blob/master/spec/creeds/Creed.schema.json)
 
 ```
 {
@@ -41,7 +43,7 @@ This format is named such due to most of the earliest creeds falling into this c
 
 #### Canon
 
-This format needed a name and so it has one. Though maybe 'Consensus' would be more fitting.
+This format needed a name and so it has one. Though maybe 'Consensus' would be more fitting. It is a list of titled strings (ie: paragraphs). Read the schema [here!](https://github.com/NonlinearFruit/Creeds.json/blob/master/spec/creeds/Canon.schema.json)
 
 ```
 {
@@ -57,7 +59,7 @@ This format needed a name and so it has one. Though maybe 'Consensus' would be m
 
 #### Confession
 
-This format is named after the Westminster Confession, which has chapters with sections.
+This format is named after the Westminster Confession. It has a list of chapters, each with a list of sections. Read more about this schema [here!](https://github.com/NonlinearFruit/Creeds.json/blob/master/spec/creeds/Confession.schema.json)
 
 ```
 {
@@ -78,7 +80,7 @@ This format is named after the Westminster Confession, which has chapters with s
 
 #### Catechism
 
-The only format with an intuitive name.
+The only format with an intuitive name. It is a list of question/answer pairs. Read more about the schema [here!](https://github.com/NonlinearFruit/Creeds.json/blob/master/spec/creeds/Catechism.schema.json)
 
 ```
 {
