@@ -105,13 +105,13 @@ Any object with a `Content` attribute could optionally have proof texts for that
   "Proofs": [
     {
       "Id": "",
-      "References": ""
+      "References": [""]
     }
   ],
   "ProofsWithScripture`": [
     {
       "Id": "",
-      "References": ""
+      "References": [""]
     }
   ]
 }
